@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kitob</title>
+    <meta name="description"
+        content="Yangi dunyolarni ochadigan kitoblar. Badiiy adabiyot, klassika va tarixiy asarlar bir joyda.">
+    <meta property="og:title" content="NUR. — Onlayn kitob do‘koni">
+    <meta property="og:description" content="O‘qing, his qiling va yangi dunyolarni kashf eting.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="4212476.png">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="intro" id="intro">
+        <div class="intro-word">KITOB</div>
+        <div class="intro-line"></div>
+    </div>
+    <div class="cursor" id="cursor"></div>
+    <div class="noise"></div>
+    <div class="scroll-progress" id="progress"></div>
+    <header class="header" id="header">
+        <a class="logo magnetic" href="#top">MAMADJONOV'S<span>.</span></a>
+        <nav class="nav" id="nav">
+            <a href="#kitoblar">Kitoblar</a>
+            <a href="#tanlov">Muharrir tanlovi</a>
+            <a href="#klub">Kitob klubi</a>
+            <a href="#savol">Savollar</a>
+        </nav>
+        <div class="header-actions">
+            <button class="cart-open magnetic" id="cartBtn">SAVAT <span id="cartCount">0</span></button>
+            <button class="menu-btn" id="menuBtn">MENYU</button>
+        </div>
+    </header>
+    <main id="top">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow reveal">ONLAYN KITOB DO‘KONI · Uychi</p>
+                <h1 aria-label="O‘qi. His qil. Uch.">
+                    <span class="title-line reveal">O‘QI<span class="dot">.</span></span>
+                    <span class="title-line outline reveal">HIS QIL<span class="dot">.</span></span>
+                    <span class="title-line reveal">UCH<span class="dot">.</span></span>
+                </h1>
+                <p class="hero-lead reveal">Har bir kitob — hali ochilmagan eshik. O‘z hikoyangizni toping va uning
+                    ichida yo‘qoling.</p>
+                <div class="hero-buttons reveal">
+                    <a class="btn primary magnetic" href="#kitoblar">KITOB TANLASH</a>
+                    <a class="text-link magnetic" href="#tanlov">MUHARRIR TANLOVI</a>
+                </div>
+                <div class="hero-stats reveal">
+                    <div><strong class="count" data-to="2400" data-suffix="+">0</strong><span>kitob mavjud</span></div>
+                    <div><strong class="count" data-to="24" data-suffix=" soat">0</strong><span>ichida yetkazish</span>
+                    </div>
+                    <div><strong class="count" data-to="18" data-suffix=" ming">0</strong><span>doimiy o‘quvchi</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-art reveal">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="hero-image magnetic">
+                    <img src="img/hero.jpg" alt="Yorug‘ sahifalari havoda raqsga tushayotgan ochiq kitob">
+                    <div class="image-scan"></div>
+                </div>
+                <div class="floating-note note-one">YANGI<br>DUNYO</div>
+                <div class="floating-note note-two">01 / 06<br>SAHIFA</div>
+            </div>
+            <div class="hero-side">KASHF ET · O‘QI · TAKRORLA</div>
+        </section>
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>BADIY ADABIYOT</span><i></i><span>TARIX</span><i></i><span>KLASSIKA</span><i></i><span>YANGI
+                    HIKOYALAR</span><i></i><span>BEPUL YETKAZISH</span><i></i>
+                <span>BADIY ADABIYOT</span><i></i><span>TARIX</span><i></i><span>KLASSIKA</span><i></i><span>YANGI
+                    HIKOYALAR</span><i></i><span>BEPUL YETKAZISH</span><i></i>
+            </div>
+        </div>
+        <section class="section catalog" id="kitoblar">
+            <div class="section-head reveal">
+                <div>
+                    <p class="eyebrow">01 · KATALOG</p>
+                    <h2>Sahifalar orasida<br><span>o‘zingizni toping</span></h2>
+                </div>
+                <p>Sinab ko‘rilgan klassikalar va yangi sevimlilaringiz. Har biri ehtiyotkorlik bilan tanlangan.</p>
+            </div>
+            <div class="catalog-tools reveal">
+                <div class="filters">
+                    <button class="filter active magnetic" data-cat="all">HAMMASI</button>
+                    <button class="filter magnetic" data-cat="badiiy">BADIY</button>
+                    <button class="filter magnetic" data-cat="klassika">KLASSIKA</button>
+                    <button class="filter magnetic" data-cat="tarix">TARIX</button>
+                </div>
+                <label class="search"><span>QIDIRISH</span><input id="search" type="search"
+                        placeholder="Kitob yoki muallif..."></label>
+            </div>
+            <div class="book-grid" id="bookGrid">
+                <article class="book magnetic reveal" data-cat="tarix" data-id="1" data-name="Yulduzli tunlar"
+                    data-author="Pirimqul Qodirov" data-price="89000" data-img="img/sahro.jpg"
+                    style="--tone:#003e5c;--delay:0s">
+                    <div class="book-art"><img src="img/sahro.jpg" alt="Yulduzli tunlar kitobining muqova rasmi"><span
+                            class="book-number">01</span><span class="book-tag">BESTSELLER</span></div>
+                    <div class="book-info">
+                        <p>TARIX · PIRIMQUL QODIROV</p>
+                        <h3>Yulduzli tunlar</h3>
+                        <div><strong>89 000 so‘m</strong><button class="add magnetic">SAVATGA</button></div>
+                    </div>
+                </article>
+                <article class="book magnetic reveal" data-cat="klassika" data-id="2" data-name="Kecha va kunduz"
+                    data-author="Abdulla Qodiriy" data-price="74000" data-img="img/orbita.jpg"
+                    style="--tone:#001f2e;--delay:.06s">
+                    <div class="book-art"><img src="img/orbita.jpg" alt="Kecha va kunduz kitobining muqova rasmi"><span
+                            class="book-number">02</span><span class="book-tag">KLASSIKA</span></div>
+                    <div class="book-info">
+                        <p>KLASSIKA · ABDULLA QODIRIY</p>
+                        <h3>Kecha va kunduz</h3>
+                        <div><strong>74 000 so‘m</strong><button class="add magnetic">SAVATGA</button></div>
+                    </div>
+                </article>
+                <article class="book magnetic reveal" data-cat="badiiy" data-id="3" data-name="Sarob"
+                    data-author="Said Ahmad" data-price="79000" data-img="img/osmon.jpg"
+                    style="--tone:#007ea7;--delay:.12s">
+                    <div class="book-art"><img src="img/osmon.jpg" alt="Sarob kitobining muqova rasmi"><span
+                            class="book-number">03</span><span class="book-tag">TANLOV</span></div>
+                    <div class="book-info">
+                        <p>BADIY · SAID AHMAD</p>
+                        <h3>Sarob</h3>
+                        <div><strong>79 000 so‘m</strong><button class="add magnetic">SAVATGA</button></div>
+                    </div>
+                </article>
+                <article class="book magnetic reveal" data-cat="badiiy" data-id="4" data-name="Alkimyogar"
+                    data-author="Paulo Koelyo" data-price="82000" data-img="img/chuqurlik.jpg"
+                    style="--tone:#003e5c;--delay:0s">
+                    <div class="book-art"><img src="img/chuqurlik.jpg" alt="Alkimyogar kitobining muqova rasmi"><span
+                            class="book-number">04</span><span class="book-tag">YANGI</span></div>
+                    <div class="book-info">
+                        <p>BADIY · PAULO KOELYO</p>
+                        <h3>Alkimyogar</h3>
+                        <div><strong>82 000 so‘m</strong><button class="add magnetic">SAVATGA</button></div>
+                    </div>
+                </article>
+                <article class="book magnetic reveal" data-cat="klassika" data-id="5" data-name="O‘tgan kunlar"
+                    data-author="Abdulla Qodiriy" data-price="68000" data-img="img/tun.jpg"
+                    style="--tone:#001f2e;--delay:.06s">
+                    <div class="book-art"><img src="img/tun.jpg" alt="O‘tgan kunlar kitobining muqova rasmi"><span
+                            class="book-number">05</span><span class="book-tag">KLASSIKA</span></div>
+                    <div class="book-info">
+                        <p>KLASSIKA · ABDULLA QODIRIY</p>
+                        <h3>O‘tgan kunlar</h3>
+                        <div><strong>68 000 so‘m</strong><button class="add magnetic">SAVATGA</button></div>
+                    </div>
+                </article>
+                <article class="book magnetic reveal" data-cat="tarix" data-id="6" data-name="Boburnoma"
+                    data-author="Zahiriddin Muhammad Bobur" data-price="95000" data-img="img/labirint.jpg"
+                    style="--tone:#007ea7;--delay:.12s">
+                    <div class="book-art"><img src="img/labirint.jpg" alt="Boburnoma kitobining muqova rasmi"><span
+                            class="book-number">06</span><span class="book-tag">NODIR NASHR</span></div>
+                    <div class="book-info">
+                        <p>TARIX · ZAHIRIDDIN MUHAMMAD BOBUR</p>
+                        <h3>Boburnoma</h3>
+                        <div><strong>95 000 so‘m</strong><button class="add magnetic">SAVATGA</button></div>
+                    </div>
+                </article>
+            </div>
+            <p class="no-results" id="noResults" hidden>Bu qidiruv bo‘yicha kitob topilmadi.</p>
+        </section>
+        <section class="section editor" id="tanlov">
+            <div class="editor-visual reveal">
+                <div class="giant-word">SAROB</div>
+                <div class="editor-book magnetic"><img src="img/osmon.jpg" alt="Muharrir tanlovi — Sarob"></div>
+                <span class="vertical-caption">MUHARRIR TANLOVI · 2026</span>
+            </div>
+            <div class="editor-copy reveal">
+                <p class="eyebrow">02 · MUHARRIR TANLOVI</p>
+                <h2>Ba’zan bitta kitob<br>butun bir <span>hayotni</span><br>o‘zgartiradi.</h2>
+                <p>“Sarob” — orzular, muhabbat va inson irodasi haqidagi kuchli asar. Uni o‘qib bo‘lgach, dunyoga biroz
+                    boshqacha qarasiz.</p>
+                <blockquote>“Eng uzoq yo‘l ham birinchi qadamdan boshlanadi.”</blockquote>
+                <button class="btn primary magnetic feature-add" data-id="3">BU KITOBNI OLISH · 79 000 SO‘M</button>
+            </div>
+        </section>
+        <section class="manifesto">
+            <p class="eyebrow reveal">BIZNING ISHONCHIMIZ</p>
+            <div class="manifesto-text reveal">KITOB — BU <span>SUKUNAT</span> ICHIDAGI ENG KUCHLI <span>OVOZ.</span>
+            </div>
+            <div class="manifesto-words" aria-hidden="true">O‘QISH · O‘YLASH · O‘ZGARISH · O‘QISH · O‘YLASH · O‘ZGARISH
+            </div>
+        </section>
+        <section class="section club" id="klub">
+            <div class="section-head reveal">
+                <div>
+                    <p class="eyebrow">03 · NUR KLUB</p>
+                    <h2>Yolg‘iz o‘qing.<br><span>Birga muhokama qiling.</span></h2>
+                </div>
+                <p>Har oy bitta kitob. Har hafta jonli suhbat. Minglab yangi fikrlar.</p>
+            </div>
+            <div class="club-grid">
+                <article class="club-card magnetic reveal"><span>01</span>
+                    <h3>OY KITOBI</h3>
+                    <p>Har oy muharrirlarimiz bitta kuchli asarni tanlaydi va maxsus narxda taklif qiladi.</p><b>HAR
+                        OYNING 1-KUNI</b>
+                </article>
+                <article class="club-card magnetic reveal"><span>02</span>
+                    <h3>JONLI SUHBAT</h3>
+                    <p>Mualliflar, tarjimonlar va o‘quvchilar bilan ochiq muhokamada qatnashing.</p><b>HAR SHANBA ·
+                        19:00</b>
+                </article>
+                <article class="club-card magnetic reveal"><span>03</span>
+                    <h3>SHAXSIY JAVON</h3>
+                    <p>O‘qiganlaringizni saqlang, yangi maqsad qo‘ying va o‘z maroringizni kuzating.</p><b>CHEKSIZ ·
+                        BEPUL</b>
+                </article>
+            </div>
+        </section>
+        <section class="delivery">
+            <div class="delivery-track" aria-hidden="true">24 SOAT · TOSHKENT BO‘YLAB BEPUL · 24 SOAT · TOSHKENT BO‘YLAB
+                BEPUL ·</div>
+            <div class="delivery-inner section">
+                <div class="reveal">
+                    <p class="eyebrow">04 · XIZMAT</p>
+                    <h2>Kitob sizga<br><span>tezroq yetib keladi.</span></h2>
+                </div>
+                <div class="delivery-list">
+                    <div class="delivery-row reveal"><b>01</b>
+                        <h3>TANLANG</h3>
+                        <p>Sevimli kitoblaringizni savatga qo‘shing.</p>
+                    </div>
+                    <div class="delivery-row reveal"><b>02</b>
+                        <h3>BUYURTMA QILING</h3>
+                        <p>Arizani yuboring, operatorimiz bog‘lanadi.</p>
+                    </div>
+                    <div class="delivery-row reveal"><b>03</b>
+                        <h3>O‘QISHNI BOSHLANG</h3>
+                        <p>24 soat ichida kitob qo‘lingizda bo‘ladi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section reviews">
+            <div class="section-head reveal">
+                <div>
+                    <p class="eyebrow">05 · O‘QUVCHILAR</p>
+                    <h2>Bu sahifalarda<br><span>ular ham bor.</span></h2>
+                </div>
+            </div>
+            <div class="review-grid">
+                <blockquote class="review magnetic reveal">
+                    <p>“Saytning o‘zi ham kitob kabi: ochasiz va ichidan chiqgiz kelmaydi. Buyurtmam ertasi kuni keldi.”
+                    </p>
+                    <footer>MADINA A. · TOSHKENT</footer>
+                </blockquote>
+                <blockquote class="review magnetic reveal">
+                    <p>“Kitob tanlashda qiynalardim. Muharrir tanlovi menga aynan kerakli asarni topishga yordam berdi.”
+                    </p>
+                    <footer>JASUR R. · SAMARQAND</footer>
+                </blockquote>
+                <blockquote class="review magnetic reveal">
+                    <p>“NUR klubidagi muhokamalar har bir kitobni ikki marta chuqurroq o‘qishga majbur qiladi. Zo‘r
+                        tajriba.”</p>
+                    <footer>NIGORA S. · BUXORO</footer>
+                </blockquote>
+            </div>
+        </section>
+        <section class="section faq" id="savol">
+            <div class="faq-title reveal">
+                <p class="eyebrow">06 · SAVOL-JAVOB</p>
+                <h2>Bilmoqchi<br>bo‘lganlaringiz<span>.</span></h2>
+            </div>
+            <div class="faq-list reveal">
+                <details>
+                    <summary>Yetkazib berish qancha turadi?<span>01</span></summary>
+                    <p>Toshkent bo‘ylab 200 000 so‘mdan yuqori buyurtmalar bepul. Boshqa viloyatlar uchun narx manzilga
+                        qarab hisoblanadi.</p>
+                </details>
+                <details>
+                    <summary>Buyurtma qachon keladi?<span>02</span></summary>
+                    <p>Toshkent ichida odatda 24 soat, viloyatlarga esa 2–4 ish kuni ichida yetkazamiz.</p>
+                </details>
+                <details>
+                    <summary>To‘lovni qanday qilsam bo‘ladi?<span>03</span></summary>
+                    <p>Buyurtma qabul qilingach operatorimiz qo‘ng‘iroq qiladi va qulay to‘lov usulini birga tanlaysiz.
+                    </p>
+                </details>
+                <details>
+                    <summary>Kitobni qaytarish mumkinmi?<span>04</span></summary>
+                    <p>Ha, nashriyot nuqsoni bo‘lsa 14 kun ichida almashtirib beramiz yoki pulingizni qaytaramiz.</p>
+                </details>
+            </div>
+        </section>
+        <section class="newsletter">
+            <div class="newsletter-inner reveal">
+                <p class="eyebrow">YANGI KITOBLARDAN XABARDOR BO‘LING</p>
+                <h2>Keyingi sevimli kitobingiz<br>shu yerdan boshlanadi<span>.</span></h2>
+                <form id="newsletterForm"><input required type="email" placeholder="Email manzilingiz"
+                        aria-label="Email manzilingiz"><button class="btn primary magnetic">OBUNA BO‘LISH</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <a class="logo magnetic" href="#top">NUR<span>.</span></a>
+        <p>Har bir sahifa — yangi boshlanish.</p>
+        <div><a href="#kitoblar">KATALOG</a><a href="#klub">KLUB</a><a href="tel:+998901234567">+998 50 030 54 50</a>
+        </div>
+        <small>© 2026 MAMADJONOV. ONLAYN KITOB DO‘KONI</small>
+    </footer>
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart" id="cart" aria-label="Savat">
+        <div class="cart-head">
+            <div>
+                <p>SIZNING TANLOVINGIZ</p>
+                <h2>SAVAT <span id="cartTitleCount">0</span></h2>
+            </div><button id="cartClose">YOPISH</button>
+        </div>
+        <div class="cart-body">
+            <p class="cart-empty" id="cartEmpty">Savat hozircha bo‘sh.<br>Yangi hikoyani tanlash vaqti keldi.</p>
+            <ul id="cartItems"></ul>
+        </div>
+        <div class="cart-foot">
+            <div><span>JAMI</span><strong id="cartTotal">0 so‘m</strong></div><button class="btn primary"
+                id="checkout">BUYURTMA BERISH</button><button class="clear" id="clearCart">SAVATNI TOZALASH</button>
+        </div>
+    </aside>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="main.js"></script>
+</body>
+
+</html>
